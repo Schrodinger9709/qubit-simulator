@@ -1,6 +1,6 @@
 ''' To understand single-qubit basis states and a check that a state vector is normalized. '''
 
-# To begin, we need to build an array to represent a quantum state. We can use the numpy library to create this:
+# To begin, we need to build an array to represent a quantum state. We can use the NumPy library to create this:
 import numpy as np
 
 # A qubit state is a 1D NumPy array of two complex numbers--the amplitudes. We can define these two states as follows:

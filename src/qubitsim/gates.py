@@ -3,7 +3,7 @@
 # Single-qubit gates are defined through creating 2 x 2 matrices:
 import numpy as np
 
-# A single-qubit qubit gate is a 2 x 2 array--a list of rows-- with shape of (2, 2):
+# A single-qubit gate is a 2 x 2 array--a list of rows-- with shape of (2, 2):
 I = np.array([[1, 0], [0, 1]], dtype=complex)
 X = np.array([[0, 1], [1, 0]], dtype=complex)
 Z = np.array([[1, 0], [0, -1]], dtype=complex)
